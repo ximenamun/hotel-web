@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AZVLIK Tulum - Inicio</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; color: #594637; background: #eee4d3; font-family: Arial, Helvetica, sans-serif; }
+        .announcement { padding: 9px 16px; background: #72563e; color: #f7f0e5; text-align: center; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+        nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 16px clamp(20px, 6vw, 88px); border-bottom: 1px solid #d6c6af; }
+        .marca { color: #493627; font-size: 18px; font-weight: 700; letter-spacing: .18em; white-space: nowrap; }
+        nav a { color: #594637; text-decoration: none; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; transition: opacity .2s ease; }
+        nav a:hover, nav a:focus-visible { opacity: .55; }
+        .contenido { max-width: 1500px; margin: 0 auto; padding: clamp(42px, 7vw, 94px) clamp(20px, 5vw, 72px) 76px; text-align: center; }
+        .eyebrow { margin: 0 0 18px; color: #8a6c4d; font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+        h1 { margin: 0 0 16px; color: #4b3728; font-size: clamp(38px, 6.5vw, 82px); font-weight: 500; letter-spacing: -.055em; line-height: 1; text-transform: uppercase; }
+        .contenido p { max-width: 640px; margin: 0 auto; color: #765f49; font-size: 15px; line-height: 1.8; }
+        video { display: block; width: 100%; aspect-ratio: 2.05 / 1; object-fit: cover; margin-top: clamp(30px, 5vw, 64px); background: #d7c7af; }
+        footer { display: flex; justify-content: space-between; gap: 16px; padding: 30px clamp(20px, 6vw, 88px); background: #634a35; color: #f4ecdf; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+        footer strong { color: #ead7b8; font-weight: 700; letter-spacing: .18em; }
+        @media (max-width: 640px) { nav { justify-content: center; flex-wrap: wrap; gap: 14px 20px; padding: 20px 16px; } .marca { width: 100%; text-align: center; } nav a { font-size: 10px; } .contenido { padding-top: 54px; } video { aspect-ratio: 4 / 3; } footer { flex-direction: column; align-items: center; text-align: center; } }
+    </style>
+</head>
+<body>
+
+    <div class="announcement">AZVLIK Tulum &nbsp;·&nbsp; Hospitalidad junto al mar</div>
+
+    <!-- Menú para navegar entre las 3 páginas -->
+    <nav>
+        <span class="marca">AZVLIK Tulum</span>
+        <a href="index.html">Inicio</a>
+        <a href="graficas.html">Estadísticas</a>
+        <a href="contacto.html">Galería y Contacto</a>
+    </nav>
+
+    <div class="contenido">
+        <p class="eyebrow">Tulum · Quintana Roo</p>
+        <h1>Bienvenidos a AZVLIK Tulum</h1>
+        <p>Disfruta de unas vacaciones inolvidables frente al mar con todas las comodidades.</p>
+        
+        <!-- Aquí se carga tu vídeo de IA -->
+        <video controls autoplay muted loop>
+            <source src="media videos/snapgram.io_56cq6kcstq5u.mp4" type="video/mp4">
+            Tu navegador no soporta vídeos.
+        </video>
+    </div>
+
+    <footer><strong>AZVLIK Tulum</strong><span>Un refugio boutique junto al mar</span></footer>
+
+</body>
+</html>
